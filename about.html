@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+    <link rel="icon" href="imgs/favicon.png">
+    <title>Rob Wiley :: About Me</title>
+</head>
+<body>
+<div id="wrapper">
+    <header>
+        <img src="imgs/RW_logo.png" class="mobile-head-logo center" alt="img">
+               <nav class="desk-nav">
+            <ul>
+                <li><a href="about.html" class="nav-txt">About Me</a></li>
+                <li><a href="portfolio.html" class="nav-txt">Portfolio</a></li>
+                <li><a href="index.html" class="nav-txt"><img src="imgs/RW_logo.png" class="desk-head-logo" style="margin-left: -10px;" alt="img"></li></a>
+                <li><a href="contact.html" class="nav-txt">Contact</a></li>
+                <li><a href="inquiries.html" class="nav-txt">Inquiries</a></li>
+            </ul>
+        </nav>
+    </header>
+    <nav class="mobile-nav center">
+        <a class="menu-icon" onclick="hamburger()">
+            <div> &#9776; </div>
+        </a>
+        <div class="menu-links center-txt mobile-nav-links" id="menu-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Me</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="contact.html">Contact</a>
+            <a href="inquiries.html">Inquiries</a>
+        </div>
+        </nav>
+    <main>
+        <h1 class="center-txt top-space">All About Me!</h1>
+        <h1 class="top-space">My Bio:</h1>
+        <p class="indent bottom-space">I'm an aspiring Software Developer from Bensalem, PA. I recently graduated as a member of the class of 2025 at Bucks County Technical High School. At Bucks County Technical High School I was a part of the Multimedia shop, specializing in digital design and web development. I am currently attending Thaddeus Stevens College of Technology as a member of the Class of 2027, majoring in Computer Software Engineering. At both of these schools I have learned and mastered several languages of code including HTML, CSS, Javascript, and Git.</p>
+        <h1 class="top-space">Certifications:</h1>
+        <p class="indent bottom-space"> While at Bucks County Technical High School, I gained many graphic and web design certifications, in the gallery below is a collection of all of the certifications I've earned.</p>
+        <div class="desk-cert-gal top-space">
+            <div>
+                <img src="imgs/ps-cert.png" alt="cert">
+                <p>Adobe Photoshop Certified Professional</p>
+            </div>
+            <div>
+                <img src="imgs/ai-cert.png" alt="cert">
+                <p>Adobe Illustrator Certified Professional</p>
+            </div>
+            <div>
+                <img src="imgs/exp-cert.png" alt="cert">
+                <p>Adobe Express Certified Professional</p>
+            </div>
+            <div>
+                <img src="imgs/dw-cert.png" alt="cert">
+                <p>Adobe Dreamweaver Certified Professional</p>
+            </div>
+        </div>
+        <div class="desk-cert-gal2 bottom-space top-space">
+            <div>
+                <img src="imgs/vis-cert.png" alt="cert">
+                <p>Adobe Visual Design Certified Professional</p>
+            </div>
+            <div>
+                <img src="imgs/mark-cert.png" alt="cert">
+                <p>Adobe Marketing Design Certified Professional</p>
+            </div>
+            <div>
+                <img src="imgs/web-cert.png" alt="cert">
+                <p>Adobe Web Design Certified Professional</p>
+            </div>
+        </div>
+    </main>
+    <aside class="mobile-cert-gal top-space">
+        <div class="container slideshow spacer">
+
+            <!-- Full-width images with number text -->
+                <div class="mySlides top-space">
+                  <div class="numbertext">1 / 7</div>
+                    <img src="imgs/ps-cert-mobile.png" class="center bottom-space" alt="cert">
+                    <p id="caption" class="center-txt bottom-space">Adobe Photoshop Certified Professional</p>
+                </div>
+  
+                <div class="mySlides top-space">
+                  <div class="numbertext">2 / 7</div>
+                    <img src="imgs/ai-cert-mobile.png" class="center bottom-space" alt="cert">
+                    <p id="caption" class="center-txt bottom-space">Adobe Illustrator Certified Professional</p>
+                </div>
+  
+                <div class="mySlides top-space">
+                  <div class="numbertext">3 / 7</div>
+                    <img src="imgs/exp-cert-mobile.png" class="center bottom-space" alt="cert">
+                    <p id="caption" class="center-txt bottom-space">Adobe Express Certified Professional</p>
+                </div>
+  
+                <div class="mySlides top-space">
+                  <div class="numbertext">4 / 7</div>
+                    <img src="imgs/dw-cert-mobile.png" class="center bottom-space" alt="cert">
+                    <p id="caption" class="center-txt bottom-space">Adobe Dreamweaver Certified Professional</p>
+                </div>
+  
+                <div class="mySlides top-space">
+                  <div class="numbertext">5 / 7</div>
+                    <img src="imgs/vis-cert-mobile.png" class="center bottom-space" alt="cert">
+                    <p id="caption" class="center-txt bottom-space">Adobe Visual Design Certified Professional</p>
+                </div>
+  
+                <div class="mySlides top-space">
+                  <div class="numbertext">6 / 7</div>
+                    <img src="imgs/mark-cert-mobile.png" class="center bottom-space" alt="cert">
+                    <p id="caption" class="center-txt bottom-space">Adobe Marketing Design Certified Professional</p>
+                </div>
+
+                <div class="mySlides top-space">
+                    <div class="numbertext">7 / 7</div>
+                      <img src="imgs/web-cert-mobile.png" class="center bottom-space" alt="cert">
+                      <p id="caption" class="center-txt bottom-space">Adobe Web Design Certified Professional</p>
+                  </div>
+  
+            <!-- Next and previous buttons -->
+                <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                <a class="next" onclick="plusSlides(1)">&#10095;</a>
+  
+            <!-- Image text -->
+                <div class="caption-container">
+                  <p id="caption"></p>
+                </div>
+    </aside>
+    <footer>
+        <h2 class="center-txt bottom-space">Copyright &copy; 2025. All Rights Reserved.</h2>
+        <div class="footer-grid">
+            <div>
+                <h2 class="top-space">Quick Links:</h2>
+                <ul>
+                    <li><a href="https://www.instagram.com/4.3_rob?igsh=bTBnNG52azBkNDl4">Instagram</a></li>
+                    <li><a href="https://snapchat.com/t/F7lNq9bu">Snapchat</a></li>
+                    <li><a href="mailto:robertpwileyjr@gmail.com">Email</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2 class="top-space">Rob Wiley</h2>
+                <ul class="footer-list">
+                    <li><a href="index.html" class="nav-txt">Home</a></li>
+                    <li><a href="about.html" class="nav-txt">About Me</a></li>
+                    <li><a href="portfolio.html" class="nav-txt">Portfolio</a></li>
+                    <li><a href="contact.html" class="nav-txt">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <img src="imgs/RW_otherlogov2.png" alt="logo" class="footer-logo top-space">
+            </div>
+        </div>
+        <a class="top" href="#top">Back to Top ^</a>
+    </footer>
+</div>
+</body>
+<script src="scripts/script.js"></script>
+</html>

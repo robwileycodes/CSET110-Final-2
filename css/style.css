@@ -1,0 +1,736 @@
+/* css reset */
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-weight: normal;
+}
+
+/* misc rules */
+.center {
+	display: block;
+    margin: 0 auto;
+}
+
+.center-txt {
+    text-align: center;
+}
+
+.indent {
+	text-indent: 35px;
+}
+
+.top-space {
+	padding-top: 20px;
+}
+
+.bottom-space {
+	padding-bottom: 20px;
+}
+
+/* body, main , imgs n links  */
+body {
+    font-family: "Patrick Hand";
+    color: #000;
+}
+
+main, aside {
+    margin: 0 100px;
+}
+
+a {
+    color: #000;
+}
+
+p, a, .caption {
+    font-size: 1.5em;
+}
+
+
+/* style rules for header */
+
+header {
+    position: relative;
+    z-index: 10;
+    width: 100%;
+    background-color: #fff;
+}
+
+.mobile-head-logo { 
+    display: block;
+    width: 250px;
+}
+
+.desk-head-logo {
+    display: none;
+}
+
+/* style rule for nav */
+
+.desk-nav {
+    display: none;
+}
+
+.mobile-nav div a  {
+    color: #000;
+    text-decoration: none;
+    font-family: "Patrick Hand", cursive;
+    font-weight: 400;
+    font-style: normal;
+    display: block;
+    font-size: 1.5em;
+    background-color: #fff;
+}
+
+.menu-icon {
+	display: block;
+	font-size: 2em; 
+	padding: 0;
+	border: none;
+	cursor: pointer;
+	position: relative;
+	z-index: 20;
+	margin: 0 auto;
+	text-align: center;
+    background-color: #fff;
+    border-bottom: 4px solid #000;
+}
+
+#menu-icon {
+    rotate: 0deg;
+}
+
+
+#menu-links {
+	position: absolute;
+	width: 100%;
+	top: 120px;
+	transition-duration: 0.5s;
+	cursor: pointer;
+    color: #000;
+}
+
+#menu-links a {
+    border-bottom: 2px solid #000;
+}
+
+#menu-links a:active {
+    color: #fff;
+    background-color: #000;
+    transition-duration: 0.3s;
+}
+
+/* style rules for main */
+.home-desk-link {
+    display: none;
+}
+
+.home-title {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.desk-cert-gal, .desk-cert-gal2 {
+    display: none;
+}
+
+.desk-portfolio {
+    display: none;
+}
+
+.dr-lightning-grid-mobile {
+    display: block;
+    margin-top: 40px;
+    max-width: 100%;
+}
+
+.allclasslogo, .dr-logo {
+    display: block;
+    height: 190px;
+    padding: 30px 0;
+    margin: 0 auto;
+    cursor: pointer;
+}
+
+.dr-logo {
+    border-radius: 100px;
+}
+
+
+.dr-site {
+    display: none;
+}
+
+.dr-site-link {
+    font-size: 1.5em;
+}
+
+.all-class, .dr-lightning-grid {
+    border-top: 4px solid #000;
+}
+
+.socials {
+    display: none;
+}
+
+.allclasstablet {
+    display: none;
+}
+
+.left-mobile {
+    margin: 0 auto;
+    max-width: 300px;
+}
+
+.info:nth-child(2) {
+    display: block;
+    margin-right: 2000px;
+}
+
+.viewport-desktop, .viewport2 {
+    display: none;
+}
+
+.allclassmobile iframe {
+    display: block;
+    margin: 0 auto;
+}
+
+.portfolio {
+    margin-top: 50px;
+}
+
+
+/* style rules for form */
+
+form {
+    margin: 0 auto;
+}
+
+fieldset {
+    padding: 30px;
+}
+
+input {
+    padding: 5px 0;
+    text-indent: 10px;
+}
+
+textarea {
+    display: inline-block;
+}
+
+input, textarea, fieldset {
+    border: 2px solid #000;
+    border-radius: 10px;
+}
+
+legend {
+    padding: 25px 0;
+    font-size: 1.2em;
+}
+
+label, input, textarea {
+    font-size: 1.25em;
+    margin: 10px 0;
+}
+
+
+#submit, #reset {
+    background-color: #fff;
+    border: 2px solid #000;
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-family: "Patrick Hand";
+    font-size: 1.5em;
+    margin: 20px auto;
+    transition-duration: 0.3s;
+}
+
+.btns {
+    display: grid;
+    grid-template-columns: auto auto;
+    margin: 30px 0 ;
+}
+
+#submit:hover, #reset:hover {
+    padding: 15px 25px;
+    font-size: 1.75em;
+    cursor: pointer;
+    transition-duration: 0.3s;
+}
+
+.desk-lightning-link {
+    display: none;
+}
+
+/* cert slideshow */
+
+.container {
+    position: relative;
+  }
+  
+
+  .mySlides {
+    display: none;
+  }
+
+.cursor {
+    cursor: pointer;
+  }
+
+  .prev,
+  .next {
+    cursor: pointer;
+    position: absolute;
+    top: 40%;
+    width: auto;
+    padding: 0 10%;
+    margin-top: -30px;
+    color: #000;
+    font-weight: bold;
+    font-size: 20px;
+    border-radius: 0 3px 3px 0;
+    -webkit-user-select: none;
+    user-select: none;
+    transition-duration: 0.3s;
+  }
+
+  .prev1, .next1 {
+    position: absolute;
+    cursor: pointer;
+    color: #000;
+    font-weight: bold;
+    font-size: 20px;
+    border-radius: 0 3px 3px 0;
+    -webkit-user-select: none;
+    user-select: none;
+    transition-duration: 0.3s;
+    top: 950px;
+    margin: 0 auto;
+  }
+
+  .prev1 {
+    left: 20px;
+  }
+
+  .next1 {
+    right: 20px;
+  }
+
+  .next {
+    right: 0;
+    border-radius: 3px 0 0 3px;
+  }
+  
+  .prev:hover, .next:hover, .next1:hover, .prev1:hover   {
+    font-size: 25px;
+    transition-duration: 0.3s;
+  }
+  
+  .numbertext {
+    color: #000;
+    font-size: 1.5em;
+    padding: 8px 12px;
+    position: absolute;
+    top: 0;
+    margin-top: -35px;
+  }
+
+  .caption-container {
+    text-align: center;
+    background-color: #fff;
+    font-family: Verdana, sans-serif;
+    font-weight: bold;
+    padding: 2px 16px;
+    color: #000;
+  }
+  
+  .row:after {
+    content: "";
+    display: table;
+    clear: both;
+  }
+
+  .mySlides .cans {
+    height: 1000px;
+  }
+  
+
+/* style rules for footer */
+
+footer {
+    padding: 20px;
+    border-top: 4px solid #000;
+    margin: 0 auto;
+}
+
+.footer-grid {
+    margin: 0 auto;
+    text-align: center;
+}
+
+.footer-grid ul {
+    list-style-type: none;
+}
+
+.footer-grid img {
+    width: 120px;
+    margin-top: 30px;
+}
+
+
+.top {
+    display: flex;
+    justify-content: center;
+    font-size: 1.5em;
+    padding: 20px;
+}
+
+/* tablet */
+@media screen and (min-width: 768px) {
+
+    /* style rules for header */
+    
+    .mobile-head-logo { 
+        display: none;
+    }
+
+    .desk-head-logo {
+        display: block;
+        width: 250px;
+        transition-duration: 0.3s;
+    }
+
+    /* style rule for nav */
+    .desk-nav {
+        display: block;
+        border-bottom: 4px solid #000;
+    }
+
+    .desk-nav a {
+        transition-duration: 0.3s;
+        font-size: 1.75em;
+    } 
+
+    .mobile-nav {
+        display: none;
+    }
+    
+    nav ul {
+        display: flex;
+        justify-content: space-around;
+        list-style-type: none;
+        padding-top: 20px;
+    }
+
+    nav ul li a {
+        display: block;
+        margin-top: 150px;
+        text-decoration: none;
+        font-family: "Patrick Hand", cursive;
+        color: #000;
+        font-size: 1.75em;
+    }
+
+    nav ul li a:hover {
+        text-decoration: underline;
+        font-size: 2em;
+        transition-duration: 0.3s;
+    }
+    nav ul li a img {
+        margin-left: 22.5px;
+        position: relative;
+        top: -100px;
+        cursor: pointer;
+        transition-duration: 0.3s;
+    }
+
+    nav ul li img:hover {
+        width: 275px;
+        transition-duration: 0.3s;
+        cursor: pointer;
+    }
+
+    a .nav-txt {
+        cursor: pointer;
+    }
+
+
+    /* style rules for main */
+    .home-frame {
+        display: grid;
+        grid-template-columns: 47.5% 47.5%;
+        grid-gap: 5%;
+        margin-top: 80px
+    }
+
+    .home-mobile-link {
+        display: none;
+    }
+
+    .home-desk-link {
+        display: block;
+        font-size: 1.3em;
+        transition-duration: 0.3s;
+        margin-bottom: 30px;
+    }
+
+    .home-desk-link:hover {
+        font-size: 1.5em;
+        transition-duration: 0.3s;
+    }
+
+    .viewport-desktop {
+        display: block;
+    }
+    
+    .dr-lightning-grid div {
+        margin: 20px;
+    }
+
+    .dr-lightning-grid {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .desk-lightning-link {
+        display: block;
+        margin-top: 40px;
+    }
+
+    .desk-lightning-link a {
+        font-size: 1em;
+    }
+
+
+    .all-class-frame {
+        width: 600px;
+    }
+
+    .left-mobile {
+        max-width: 370px;
+    }
+
+    .viewport-desktop {
+        display: none;
+    }
+
+    .logo-img {
+        padding-top: 300px;
+    }
+
+    .allclassmobile {
+        display: none;
+    }
+
+    .allclasstablet {
+        display: flex;
+    }
+
+    .allclasstablet img {
+        margin: 30px auto;
+        width: 400px;
+    }
+
+    .project-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .project-container img {
+        padding: 0px;
+        margin: 30px 50px;
+    }
+
+    .allclasslogo:hover, .dr-logo:hover { 
+        box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.3);
+        transition-duration: 0.3s;
+    }
+
+    /* style rules for form */
+
+    form {
+         max-width: 60%;
+    }
+
+    input {
+        
+        margin: 10px 15px;
+    }
+
+    /* style rules for footer */
+
+    .footer-grid {
+        display: flex;
+        justify-content: space-around;
+    }
+
+    .footer-grid img {
+        margin-top: 0;
+    }
+
+    .footer-home {
+        position: relative;
+        max-width: 100%;
+        bottom: 0;
+        margin-top: 40px;
+    }
+}
+
+/* desktop */
+@media screen and (min-width: 1000px) {
+    .desk-cert-gal img , .desk-cert-gal2 img {
+        width: 200px;
+        margin: 0 3%;
+    }
+
+    .desk-cert-gal, .desk-cert-gal2  {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 40px;
+        text-align: center;
+    }
+
+    .desk-cert-gal div {
+        margin: 0 20px;
+    }
+
+    .desk-cert-gal2 div {
+        margin: 0 60px;
+    }
+
+
+    .mobile-cert-gal {
+        display: none;
+    }
+
+    /* cans */
+    .desk-portfolio {
+        display: block;
+        padding: 0 60px;
+    }
+    .dr-site {
+        display: block;
+        margin: 0 auto;
+    }
+
+    .viewport-mobile, .viewport-mobile2 {
+        display: none;
+    }
+
+    .viewport-desktop, .viewport2 {
+        display: block;
+        margin: 50px auto;
+        text-align: center;
+    }
+
+    #mobile {
+    display: block;
+    }
+
+    #mobile2 {
+        display: grid;
+        grid-template-columns: 50% 50%;
+    }
+
+    #desk, #desk2 {
+        display: none;
+}
+
+    .btn {
+        display: inline-block;
+        padding: 10px;
+        margin: 20px auto;
+        font-size: 1.1em;
+        transition-duration: 0.3s;
+        text-decoration: underline;
+    }
+
+    .btn:hover {
+        font-size: 1.25em;
+        transition-duration: 0.3s;
+        cursor: pointer;
+}
+
+
+
+    .dr-lightning-grid2 {
+        display: grid;
+        grid-template-columns: 47.5% 47.5%;
+        grid-gap: 5%;
+    }
+
+
+    .next1 {
+        right: 47%;
+    }
+
+    .allclasstablet {
+        display: none;
+    }
+
+    .socials {
+        display: block;
+    }
+
+    .contact-grid {
+        display: grid;
+        grid-template-columns: auto auto;
+        text-align: center;
+        margin: 0 auto;
+    }
+
+    a .contact-link {
+        transition-duration: 0.3s;
+        font-size: 1em;
+    }
+
+    a .contact-link:hover {
+        font-size: 1.2em;
+        cursor: pointer;
+    }
+
+    .inq-txt {
+        text-align: center;
+    }
+
+
+    .info {
+        margin-left: 60px;
+    }
+
+    .footer-contact {
+        position: absolute;
+        width: 100%;
+        bottom: 0;
+    }
+
+    .contact-space {
+        padding-top: 150px;
+    }
+}
+
+
+/* wrapper */
+
+@media screen and (min-width: 1700px) {
+    body {
+        background-color: #fff;
+		height: 100%;
+    }
+
+    #wrapper {
+        width: 1700px;
+        margin: 0 auto;
+        background-color: #fff;
+    }
+
+    .footer-home {
+        width: 1700px;
+    }
+
+}

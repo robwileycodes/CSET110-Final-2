@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+    <link rel="icon" href="imgs/favicon.png">
+    <title>Rob Wiley :: Dr. Lightning</title>
+</head>
+<body>
+<div id="wrapper">
+    <header>
+        <img src="imgs/RW_logo.png" class="mobile-head-logo center" alt="img">
+        <nav class="desk-nav">
+            <ul>
+                <li><a href="about.html" class="nav-txt">About Me</a></li>
+                <li><a href="portfolio.html" class="nav-txt">Portfolio</a></li>
+                <li><a href="index.html" class="nav-txt"><img src="imgs/RW_logo.png" class="desk-head-logo" style="margin-left: -10px;" alt="img"></li></a>
+                <li><a href="contact.html" class="nav-txt">Contact</a></li>
+                <li><a href="inquiries.html" class="nav-txt">Inquiries</a></li>
+            </ul>
+        </nav>
+    </header>
+    <nav class="mobile-nav center">
+        <a class="menu-icon" onclick="hamburger()">
+            <div> &#9776; </div>
+        </a>
+        <div class="menu-links center-txt mobile-nav-links" id="menu-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Me</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="contact.html">Contact</a>
+            <a href="inquiries.html">Inquiries</a>
+        </div>
+        </nav>
+    <main>
+        <div>
+                <div>
+                    <h1 class="bottom-space top-space center-txt">Dr. Lightning</h1>
+                    <p class="indent">Dr. Lightning is a template of a soda company completely created by myself in order to practice my Web and Graphic Design Skills. The brand consists of a custom logo, 4 different flavor designs, and a website.</p>
+                    <p class="desk-lightning-link">To view the entire website, click <a href="https://bucksweb.org/2025/Energy/RW_EnergyDrinkSite/index.html" target="_blank">here.</a></p>
+                </div>
+            </div>
+            <div class="viewport-mobile">
+                <div class="soda-slides">
+                    <div class="slideshow-container">
+
+            
+                        <div class="mySlides fade top-space" id="slide1">
+                            <img src="imgs/cola-can.png" class="center can" alt="img" height="600px">
+                            <br>
+                            <div class="center-txt caption">Dr. Lightning's Original Cola</div>
+                            <br>
+                        </div>
+                    
+                        <div class="mySlides fade top-space">
+                            <img src="imgs/orange-can.png" class="center can" alt="img" height="600px">
+                            <br>
+                            <div class="center-txt caption">Dr. Lightning's Orange Soda</div>
+                            <br>
+                        </div>
+                    
+                        <div class="mySlides fade top-space">
+                            <img src="imgs/vanilla-can.png" class="center can" alt="img" height="600px">
+                            <br>
+                            <div class="center-txt caption">Dr. Lightning's Vanilla</div>
+                            <br>
+                        </div>
+            
+                        <div class="mySlides fade top-space">
+                            <img src="imgs/strawberry-can.png" class="center can" alt="img" height="600px">
+                            <br>
+                            <div class="center-txt caption">Dr. Lightning's Strawberries and Cream</div>
+                            <br>
+                        </div>
+            
+                        <a class="prev1" onclick="plusSlides1(-1)">&#10094;</a>
+                        <a class="next1" onclick="plusSlides1(1)">&#10095;</a>
+                    </div>
+                </div>
+                <div class="dr-site-link center-txt bottom-space">
+                    <a href="https://bucksweb.org/2025/Energy/RW_EnergyDrinkSite/index.html" target="_blank">Click here to view Dr. Lightning's Website!</a>
+                </div>
+            </div>
+
+            <div class="viewport-desktop">
+                <div id="mobile">
+                    <iframe src="https://bucksweb.org/2025/Energy/RW_EnergyDrinkSite/index.html" width="400px" height="800px" class="center" title="title" href="https://bucksweb.org/2025/Energy/RW_EnergyDrinkSite/index.html"></iframe>
+                </div>
+                <div id="desk">
+                    <iframe src="https://bucksweb.org/2025/Energy/RW_EnergyDrinkSite/index.html" width="900px" height="800px" class="center" title="title"></iframe>
+                </div>
+                <a class="btn" onclick="viewport()">
+                <div> 
+                    <h1>Click here to see different viewports!</h1> 
+                </div>
+             </a>
+            </div>
+    </main>
+    <aside>
+
+    </aside>
+    <footer>
+        <h2 class="center-txt bottom-space">Copyright &copy; 2025. All Rights Reserved.</h2>
+        <div class="footer-grid">
+            <div>
+                <h2 class="top-space">Quick Links:</h2>
+                <ul>
+                    <li><a href="https://www.instagram.com/4.3_rob?igsh=bTBnNG52azBkNDl4">Instagram</a></li>
+                    <li><a href="https://snapchat.com/t/F7lNq9bu">Snapchat</a></li>
+                    <li><a href="mailto:robertpwileyjr@gmail.com">Email</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2 class="top-space">Rob Wiley</h2>
+                <ul class="footer-list">
+                    <li><a href="index.html" class="nav-txt">Home</a></li>
+                    <li><a href="about.html" class="nav-txt">About Me</a></li>
+                    <li><a href="portfolio.html" class="nav-txt">Portfolio</a></li>
+                    <li><a href="contact.html" class="nav-txt">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <img src="imgs/RW_otherlogov2.png" alt="logo" class="footer-logo top-space">
+            </div>
+        </div>
+        <a class="top" href="#top">Back to Top ^</a>
+    </footer>
+</div>
+</body>
+<script src="scripts/script.js"></script>
+</html>
