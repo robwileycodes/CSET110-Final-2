@@ -200,6 +200,15 @@ header {
     margin-top: 50px;
 }
 
+.link-grid {
+    text-align: center;
+}
+
+.link-grid a {
+    display: block;
+    margin: 10px 0;
+}
+
 
 /* style rules for form */
 
@@ -354,6 +363,24 @@ label, input, textarea {
 
   .mySlides .cans {
     height: 1000px;
+  }
+
+  .tictactoe, .rps, .glist {
+    display: none;
+  }
+
+  .tictactoe-link, .rps-link, .glist-link {
+    display: block;
+    margin: 40px 0;
+  }
+
+  .portfolio-link {
+    display: block;
+    margin-bottom: 30px;
+  }
+
+  .portfolio-link a {
+    font-size: 1em;
   }
   
 
@@ -550,6 +577,15 @@ footer {
         transition-duration: 0.3s;
     }
 
+    .link-grid {
+        display: flex;
+        justify-content: center;
+    }
+    
+    .link-grid a {
+        margin: 40px;
+    }
+
     /* style rules for form */
 
     form {
@@ -671,6 +707,19 @@ footer {
 
     .allclasstablet {
         display: none;
+    }
+
+    .tictactoe-link, .rps-link, .glist-link {
+        display: none;
+        margin: 40px 0;
+    }
+
+    .tictactoe, .rps, .glist {
+        border: 2px solid #000;
+        display: block;
+        height: 800px;
+        width: 80%;
+        margin: 60px auto;
     }
 
     .socials {
